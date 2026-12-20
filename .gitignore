@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment files and local databases
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+
+# Local/editor files
+*.log
+.DS_Store
+.idea/
+.vscode/
